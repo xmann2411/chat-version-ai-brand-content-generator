@@ -1,0 +1,18 @@
+﻿{
+  "name": "chat-version-ai-brand-content-generator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Chat version of the AI brand content generator: brand name -> sources -> brief -> photos -> analysis -> plan -> copy -> backgrounds -> posts -> QA",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "playwright-core": "^1.65.1"
+  }
+}
